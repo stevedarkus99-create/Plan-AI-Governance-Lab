@@ -1,0 +1,7 @@
+{
+  "name": "Plan-AI Governance Lab",
+  "description": "An advanced AI-powered land analysis dashboard featuring an interactive explainability panel. It provides developers and planners with deep transparency into how AI scores development potential, showing feature importance, counterfactuals, and data provenance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
